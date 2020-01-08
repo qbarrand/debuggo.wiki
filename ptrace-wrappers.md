@@ -1,1 +1,2 @@
 - https://godoc.org/github.com/tfogal/ptrace
+- https://godoc.org/github.com/hjr265/ptrace.go/ptrace
